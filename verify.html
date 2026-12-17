@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake ID Verification</title>
+<style>
+  body { max-width: 38rem; margin: 4rem auto; padding: 0 1rem; font: 1rem/1.5 system-ui; }
+  button { font: inherit; padding: .5rem .8rem; }
+  code { overflow-wrap: anywhere; }
+</style>
+<main>
+  <p><a href="/">Back to dashboard</a></p>
+  <h1>ID verification</h1>
+  <p>Simulated Plaid flow. No identity data or documents are collected.</p>
+  <p>Task: <code id="task">—</code></p>
+  <ol aria-live="polite">
+    <li id="created" hidden>Fake Plaid IDV link created.</li>
+    <li id="verified" hidden>Verification callback received.</li>
+    <li id="uploaded" hidden>Document upload callback received.</li>
+    <li id="failure-receipt" hidden></li>
+    <li id="completed" hidden>Verification complete. Result: <code id="result"></code></li>
+  </ol>
+  <p id="status" role="status">Loading verification…</p>
+  <p id="error" role="alert"></p>
+  <button id="next" hidden></button>
+  <button id="fail" hidden></button>
+</main>
+<script src="/demo.js" defer></script>
